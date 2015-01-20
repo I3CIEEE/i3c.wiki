@@ -1,7 +1,7 @@
 Primeros pasos. Configurar Java y Git.
 
-Instalar javas default-jre
-Instalar sun
+*Instalar javas default-jre
+*Instalar sun
 Instalar git
 configuración -->
 git config --global user.name ”tu nombre y apellidos" 
